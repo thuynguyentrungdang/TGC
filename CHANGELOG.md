@@ -1,5 +1,8 @@
 # Changelog
 
+## [3.0.2]
+- Fixed: LWRCI Railskin (black) was classed as a tactical device. It is now an auxiliary part like the FDE, OD and KAC rail covers.
+
 ## [3.0.1]
 - Fixed: TGC belts (combat belts, Police belt, MULE belts) could be equipped in the Rigs slot. They now fit only the Armband slot.
 
