@@ -25,13 +25,14 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "Tactical Gear Component";
     public string Author { get; init; } = "MonoPixel";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("3.0.2");
+    public SemanticVersioning.Version Version { get; init; } = new("3.0.3");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new()
     {
-        { "com.wtt.commonlib", new Range("~3.0.0") }
+        { "com.wtt.commonlib", new Range("~3.0.0") },
+        { "com.wtt.packnstrap", new Range("~2.1.0") }
     };
     public string? Url { get; init; } = "";
     public string? License { get; init; } = "MIT";
